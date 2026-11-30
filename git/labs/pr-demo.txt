@@ -1,0 +1,1 @@
+Procedure: Verify application health, review monitoring alerts, inspect logs, and escalate if required.
